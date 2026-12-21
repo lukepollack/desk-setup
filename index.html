@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke's desk setup</title>
+<meta name="claude:search" content="A shop page for a 2026 dream desk and home office setup: a full-width photo of the finished room up top, then every product as a photo card with a shop link, grouped by category, plus answers to common gear questions. Visitors search, jump to a category and open the store page. Dark room look with walnut tones, bold italic white headlines and yellow buttons, like a YouTube thumbnail or an Amazon storefront.">
+<meta name="description" content="Every product in my 2026 dream desk setup, with links to buy.">
+<meta property="og:title" content="Luke's desk setup">
+<meta property="og:description" content="Every product in my 2026 dream desk setup, with links to buy.">
+<meta property="og:image" content="setup/hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@1,800;1,900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0d0e11;--panel:#16171b;--panel2:#1d1f24;--ink:#f4f1ec;--mute:#a19c95;--wal:#9a5f3a;--yel:#ffc21a;--cyan:#3ec6ff;--red:#ff3b3b;--line:#2a2c32}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+img{max-width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+h1,h2,.big{font-family:Montserrat,"Arial Black",sans-serif;font-style:italic;font-weight:900;margin:0;line-height:1.02;letter-spacing:-.01em}
+/* hero */
+.hero{position:relative;min-height:min(86vh,820px);display:flex;align-items:flex-end;background:#000 url(setup/hero.jpg) center 40%/cover no-repeat}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0d0e1100 35%,#0d0e11cc 72%,var(--bg) 100%)}
+.hero .wrap{position:relative;width:100%;padding-bottom:clamp(28px,5vw,56px)}
+.by{font-weight:600;color:#ddd6cc;margin:0 0 10px;font-size:15px}
+.by b{color:var(--yel)}
+h1{font-size:clamp(44px,8vw,96px);text-transform:uppercase;text-shadow:0 0 28px #ffffff55,0 2px 0 #0006}
+h1 span{color:var(--yel);text-shadow:0 0 24px #ffc21a66}
+.lede{font-size:clamp(17px,1.6vw,19px);max-width:46ch;margin:14px 0 22px;color:#e9e3da}
+.cta{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:12px;background:var(--yel);color:#111;font:700 16px Inter,sans-serif;text-decoration:none;border:0;cursor:pointer;box-shadow:0 6px 24px #ffc21a33}
+.btn:hover{filter:brightness(1.07)}
+.btn.alt{background:#ffffff1a;color:var(--ink);box-shadow:none;border:1.5px solid #ffffff55;backdrop-filter:blur(6px)}
+.btn.alt:hover{background:#ffffff2e}
+.code{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 8px 0 16px;border-radius:12px;background:#0d0e11b3;border:1.5px dashed #ffffff55;backdrop-filter:blur(6px)}
+.code span{font-size:15px;color:#ddd6cc}
+.code b{font:900 italic 20px Montserrat,sans-serif;letter-spacing:.04em}
+.code button{min-height:36px;padding:0 14px;border-radius:8px;border:0;background:#ffffff1f;color:var(--ink);font:600 14px Inter,sans-serif;cursor:pointer}
+.code button:hover{background:#ffffff33}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
+.glow{height:3px;background:linear-gradient(90deg,transparent,var(--cyan) 20%,var(--cyan) 80%,transparent);box-shadow:0 0 18px 2px #3ec6ff88}
+/* bar */
+.bar{position:sticky;top:0;z-index:5;background:#0d0e11f2;backdrop-filter:blur(8px);border-bottom:1px solid var(--line);margin-top:clamp(32px,4vw,52px)}
+.bar .wrap{display:flex;gap:10px;align-items:center;padding-block:10px}
+.cats{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1}
+.cats a{flex:none;text-decoration:none;font-weight:600;font-size:15px;padding:10px 14px;border-radius:10px;color:var(--mute)}
+.cats a:hover{background:var(--panel2);color:var(--ink)}
+#q{flex:0 1 240px;font:16px Inter,sans-serif;min-height:44px;padding:0 14px;border-radius:10px;border:1.5px solid var(--line);background:var(--panel);color:var(--ink)}
+/* products */
+section.cat{padding-top:clamp(32px,4vw,52px)}
+.sh{display:flex;justify-content:space-between;align-items:flex-end;gap:10px 16px;flex-wrap:wrap;margin-bottom:16px}
+.sh h2{font-size:clamp(28px,3.6vw,40px);text-transform:uppercase}
+.sh p{margin:0;color:var(--mute);font-size:15px}
+.sh p b{color:var(--yel)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:12px}
+.item{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;transition:border-color .15s,transform .15s}
+.item:hover{border-color:var(--yel);transform:translateY(-3px)}
+.ph{aspect-ratio:1;background:#fff;display:grid;place-items:center;padding:16px}
+.ph img{max-height:100%;object-fit:contain}
+.ph.full{padding:0}.ph.full img{width:100%;height:100%;max-height:none;object-fit:cover}
+.tx{padding:12px 14px 14px;display:flex;flex-direction:column;gap:2px;flex:1}
+.tx h3{margin:0;font-size:15.5px;font-weight:600;line-height:1.3}
+.tx p{margin:0;font-size:13.5px;color:var(--mute)}
+.tx .go{margin-top:auto;padding-top:10px;font-weight:700;font-size:14px;color:var(--yel)}
+.empty{display:none;color:var(--mute);font-size:17px;padding:32px 0}
+/* faq */
+.faq{padding-top:clamp(48px,6vw,80px)}
+.faq h2{font-size:clamp(28px,3.6vw,40px);text-transform:uppercase;margin-bottom:16px}
+.qs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:10px}
+details{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:0 18px}
+summary{cursor:pointer;font-weight:700;font-size:17px;padding:16px 0;min-height:44px}
+details[open] summary{color:var(--yel)}
+details p{margin:0 0 16px;color:#cfc9c0}
+details a{color:var(--ink);font-weight:600;text-decoration-color:var(--yel);text-underline-offset:3px}
+footer{margin-top:clamp(48px,6vw,80px);border-top:1px solid var(--line);padding:28px 0 44px;color:var(--mute);font-size:14px}
+footer p{margin:0 0 6px;max-width:78ch}
+@media(max-width:620px){.bar .wrap{flex-wrap:wrap}#q{flex:1 1 100%}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.ph{padding:10px}.tx h3{font-size:14.5px}.hero{min-height:78vh;background-position:30% 40%}}
+@media(prefers-reduced-motion:reduce){.item{transition:none}.item:hover{transform:none}}
+</style>
+</head>
+<body>
+<header class="hero">
+ <div class="wrap">
+  <p class="by">by <b>Luke Pollack</b> · @imlukepollack</p>
+  <h1>Desk setup <span>2026</span></h1>
+  <p class="lede">Everything you see in my dream desk and home office setup video, with links to every piece.</p>
+  <div class="cta">
+   <a class="btn" href="#grovemade">See the gear</a>
+   <a class="btn alt" href="https://lukepollack.gumroad.com/l/SlatesWaves">Get my wallpapers</a>
+   <div class="code"><span>Grovemade 10% off</span><b>LUKE</b><button id="copy" type="button">Copy</button></div>
+  </div>
+ </div>
+</header>
+<div class="glow"></div>
+
+<div class="bar">
+ <div class="wrap">
+  <nav class="cats" id="cats" aria-label="Categories"></nav>
+  <input id="q" type="search" placeholder="Search the setup" aria-label="Search the setup">
+ </div>
+</div>
+
+<main class="wrap" id="list"></main>
+<div class="wrap"><p class="empty" id="none">Nothing matches that. Try "monitor", "light" or "IKEA".</p></div>
+
+<section class="wrap faq" id="faq">
+ <h2>Most asked</h2>
+ <div class="qs">
+  <details><summary>What wallpaper is that?</summary><p>It's from my <a href="https://lukepollack.gumroad.com/l/SlatesWaves">SlateWaves Wallpaper Pack</a> ($7 on Gumroad): 20 high-res 6K desktop wallpapers based on stone and wave textures.</p></details>
+  <details><summary>What desk is that?</summary><p>A <a href="https://flexispot.sjv.io/E7Pro">FlexiSpot E7 Pro</a> standing desk frame with an <a href="https://geni.us/Karlby">IKEA KARLBY walnut countertop</a> as the top. The other desk is a KARLBY top too, sitting on <a href="https://geni.us/Alexdrawer">IKEA ALEX drawers</a>.</p></details>
+  <details><summary>What monitors do you use?</summary><p>Two 32" 4K OLEDs from ASUS: the <a href="https://geni.us/ASUSPG32UCDPMATTE">ROG Swift PG32UCDP</a> (matte) and the <a href="https://geni.us/ASUSXG32UCWG-GLOSSY">ROG Strix XG32UCWG</a> (glossy).</p></details>
+  <details><summary>What's the wood on the walls?</summary><p><a href="https://geni.us/WalnutSlatPanels">Walnut wide slat acoustic panels</a> from The Wood Veneer Hub.</p></details>
+  <details><summary>What keyboard is that?</summary><p>The <a href="https://geni.us/MonsgeekM1W">MonsGeek M1W</a>, with a <a href="https://geni.us/bWvAkfI">GamaKay wooden wrist rest</a>.</p></details>
+  <details><summary>What chair do you have?</summary><p>The <a href="https://flexispot.sjv.io/C7Max">FlexiSpot C7 Max</a> ergonomic chair.</p></details>
+  <details><summary>How big is the office?</summary><p>It's 10 × 14 feet.</p></details>
+  <details><summary>What paint color are the walls?</summary><p>Black by Behr.</p></details>
+  <details><summary>What lights are those?</summary><p>A mix of Nanoleaf and Govee. The <a href="#lighting">lighting section</a> has every light in the room.</p></details>
+ </div>
+</section>
+
+<footer class="wrap">
+ <p>Some of these are affiliate links. If you buy through them I may earn a small commission at no extra cost to you, which helps support the channel. As an Amazon Associate I earn from qualifying purchases.</p>
+ <p>Prices and stock change often. Check the store page for the latest.</p>
+</footer>
+
+<script>
+{
+const ST={a:"Amazon",g:"Grovemade",i:"IKEA",f:"FlexiSpot",m:"MonsGeek",x:"Xreart",w:"Wood Veneer Hub",c:"Canisteo",p:"Printables (free 3D print file)"};
+// Live Amazon photos (local copy in img/ is the fallback)
+const AZ={"B09SH31M9Z":"81py9zrFGxL","B07BL43T78":"51dA1DZ47TL","B0CFPZFZ5K":"5197IKhsw7L","B0HFS422TJ":"61n7eGYGb7L","mackie":"41eo6g555BL","5WcD8u":"41ZiW14oZ-L","7RZ2dXm":"41xGMFCKO6L","ASUSPG32UCDPMATTE":"519UJuZhNNL","ASUSXG32UCWG-GLOSSY":"51RHIg7ogsL","M4MacMini-1":"21W9d8RkFOL","QNAP-h874T-NAS":"31IOH4W7KAL","VECELOSIDETABLE":"41nu9zx0y2L","VivoMonitorArm":"415bb1AJjcL","B002V4PF3K":"71IdgZPOUKL","B00B21TLQU":"61s2OB8mVjL","B01MSDBYEE":"71kuPxz-SsL","B01MYNE2BM":"61J6cXgBqaL","B07DGTT52D":"71G0t6IndCL","B07L755X9G":"617mzv+iKjL","B07PJVMHBJ":"71lTguIWUCL","B08BKZFHQQ":"715FRnqFHCL","B08F8QX174":"51lnsBjNL0L","B08Q3RKCZH":"61i90iP1V3L","B0982247D1":"618JY+oQJ7L","B09BHWMSTD":"61e1fID45fL","B09H5VSKTZ":"716syWy9UeL","B09JKZM4CM":"815jsmzTHsL","B09KXZM4LJ":"614D5uk4XwL","B09P43P66P":"61aUBxqc5PL","B09WJ28DN3":"713YvxctifL","B09WRQPL6Y":"61oHr4SiHaL","B09XJC7JKZ":"71iwtisryJL","B09ZQPXFPV":"61b5zonGumL","B0B14QBDXL":"716syWy9UeL","B0B3VXK6BH":"61tAQ5NBTqL","B0BQ4R9SRX":"91SdM2Ug5iL","B0BSW2XZM6":"71X+OqJ3cuL","B0BW3YZ5YB":"51nj131+jgL","B0BXNCRPS1":"713yIh9bdQL","B0C1KQB4F6":"51uTB7fTJmL","B0C4NC62C6":"719vk-2u99L","B0D7MKV1CK":"71YIczFPFSL","B0DDP9F8YS":"51bqgxiWVoL","B0DG63XH6T":"71lpsyfd0kL","B0DGRNG1VZ":"71upK+R36GL","B0DK59YKRS":"41fmQI53UNL","B0DQSB2B5H":"61AG0lHV-ZL","B0DS47551P":"71JXH1RzVtL","B0F96ZVSKM":"71CvV2VJ00L","B0FC6FC3JJ":"61izImI-QaL","B0FDQP54X8":"710ZDbLvCYL"};
+const D=[
+ {id:"grovemade",t:"Grovemade",n:"Code <b>LUKE</b> for 10% off",it:[
+  ["XL Desk Shelf (walnut)","https://bit.ly/3VjNE8Y","g","gm-shelf"],["Headphone Stand","https://bit.ly/3FRZbBo","g","gm-headphone"],["Matte Desk Pad (black)","https://bit.ly/3USJ0xa","g","gm-matte"],["Wool Felt Desk Pad","https://bit.ly/3cLy02s","g","gm-wool"],["Note Taking Set","https://bit.ly/3USL9ZK","g","gm-note"],["Small Desk Tray","https://bit.ly/3KoaSV7","g","gm-tray"],["Medium Desk Tray","https://bit.ly/4bY6GXK","g","gm-tray"],["Large Desk Tray","https://bit.ly/3q7vZAX","g","gm-tray"],["iPad Stand","https://bit.ly/3RiwgNc","g","gm-ipad"],["Wood Planter","https://bit.ly/3KIkJo9","g","gm-planter"],["Felt Coasters","https://bit.ly/3RAi2Hn","g","gm-coaster"]]},
+ {id:"desk",t:"Desk and furniture",it:[
+  ["FlexiSpot E7 Pro Standing Desk Frame","https://flexispot.sjv.io/E7Pro","f","e7"],["FlexiSpot C7 Max Ergonomic Chair","https://flexispot.sjv.io/C7Max","f","c7"],["IKEA KARLBY Walnut Countertop","https://geni.us/Karlby","i","karlby"],["IKEA ALEX Drawer","https://geni.us/Alexdrawer","i","alex"],["IKEA Desk Alternatives","https://geni.us/Otherdesks","i","deskalt"],["IKEA Support Leg","https://geni.us/supportleg","i","leg"],["Furniture / Desk Risers","https://geni.us/Bo8XOvA","a","B09WJ28DN3"],["IKEA BESTÅ Wall Cabinet","https://geni.us/IKEABESTA","i","besta"],["IKEA FJÄLLBO Console Table","https://geni.us/IKEAFJALLBO","i","fjallbo"],["Side Table (PC Stand)","https://geni.us/VECELOSIDETABLE","a","VECELOSIDETABLE"],["WLIVE 9-Drawer Tall Dresser (closet storage)","https://link.amazon/B084dFbCJ","a","B09SH31M9Z"],["Grey Rug","https://geni.us/GreyRug","a","B0BQ4R9SRX"],["Canisteo Dual Motor Smart Blinds","https://www.canisteoblinds.com/?ref=LUKEPOLLACK","c","canisteo"]]},
+ {id:"tech",t:"Monitors and computers",it:[
+  ["ASUS ROG Swift PG32UCDP (matte 4K OLED)","https://geni.us/ASUSPG32UCDPMATTE","a","ASUSPG32UCDPMATTE"],["ASUS ROG XG32UCWG (glossy 4K OLED)","https://geni.us/ASUSXG32UCWG-GLOSSY","a","ASUSXG32UCWG-GLOSSY"],["BenQ 27\" 4K Monitor","https://geni.us/BENQ27-4K","a","B0DG63XH6T"],["M4 Mac Mini","https://geni.us/M4MacMini-1","a","M4MacMini-1"],["M1 Pro MacBook Pro (renewed)","https://geni.us/M1ProMBP-AmazonRenewed","a","B09P43P66P"],["QNAP TVS-h874T Thunderbolt 4 NAS","https://geni.us/QNAP-h874T-NAS","a","QNAP-h874T-NAS"],["WD Red Pro 4TB Hard Drives","https://geni.us/5WcD8u","a","5WcD8u"],["MonsGeek M1W Keyboard","https://geni.us/MonsgeekM1W","m","m1w.png"],["GamaKay Wooden Wrist Rest","https://geni.us/bWvAkfI","a","B0B3VXK6BH"],["VIVO Single Monitor Desk Mount","https://geni.us/VivoMonitorArm","a","VivoMonitorArm"],["VIVO Monitor Arm","https://geni.us/QrHO1","a","B00B21TLQU"],["ELEGOO Centauri Carbon 3D Printer","https://geni.us/1rkPCQ","a","B0FDQP54X8"]]},
+ {id:"power",t:"Docks and charging",it:[
+  ["Plugable Thunderbolt 5 Dock","https://geni.us/OOrqz","a","B0F96ZVSKM"],["Plugable Power Bar","https://geni.us/abZI4YU","a","B01MSDBYEE"],["Plugable 140W USB-C Charger","https://geni.us/140WGANCHARGER","a","B0C1KQB4F6"],["Anker Nano Smart Display Charger (45W)","https://link.amazon/B08JdoGlx","a","B0HFS422TJ"],["Plugable 10-Port USB Charger","https://geni.us/n7bs1Tj","a","B0DS47551P"],["Elago Apple Watch Stand","https://geni.us/pOAtI","a","B01MYNE2BM"]]},
+ {id:"audio",t:"Audio and camera",it:[
+  ["Mackie MC-450 Headphones","https://geni.us/MackieMC450","a","mackie"],["iLoud Micro Monitors (white)","https://link.amazon/B088LGspi","a","B07BL43T78"],["Topping DX3 Pro+ DAC / Amp","https://geni.us/YAQis","a","B0DDP9F8YS"],["FDUCE SL40 Dynamic Microphone","https://geni.us/SL40","a","B09ZQPXFPV"],["Compass Boom Arm","https://geni.us/0oIdD","a","B0BW3YZ5YB"],["SmallRig Camera Desk Mount (C-stand clamp)","https://geni.us/JusmoCameraDeskMount","a","B09KXZM4LJ"],["SmallRig 7\" Rosette Magic Arm","https://link.amazon/B0e26TAB1","a","B0CFPZFZ5K"],["Elgato Key Light Air","https://geni.us/ElgatoKeyLightAir","a","B07L755X9G"]]},
+ {id:"lighting",t:"Lighting",it:[
+  ["BenQ ScreenBar Halo","https://geni.us/BenQScreenbarHalo","a","B0DK59YKRS"],["Govee Glide","https://geni.us/GoveeGlideXL","a","B09H5VSKTZ"],["Govee Glide (newer version)","https://geni.us/BB60r","a","B0B14QBDXL"],["Govee M1 LED Strip","https://geni.us/GoveeM1LEDs","a","B0D7MKV1CK"],["Govee DreamView (updated)","https://geni.us/GoveeDreamview","a","B0C4NC62C6"],["Govee Gaming Desk LED","https://geni.us/GamingDeskLED","a","B0BXNCRPS1"],["Nanoleaf Blocks","https://geni.us/7RZ2dXm","a","7RZ2dXm"],["Nanoleaf Lines","https://amzn.to/4b0bxch","a","B0BSW2XZM6"],["Nanoleaf Smart Floor Lamp","https://geni.us/2TxqSj","a","B0DQSB2B5H"],["Nanoleaf Essentials Lightstrip","https://geni.us/ZdeQe","a","B0DGRNG1VZ"],["Nanoleaf Pegboard Desk Dock","https://geni.us/BFYO77","a","B0FC6FC3JJ"],["IKEA FADO Sphere Lamp","https://geni.us/NoVU","i","fado"],["3D Printed Lampshade (Bellows Weave)","https://www.printables.com/model/963202-bellows-weave-lamp-shade-only","p","lampshade",1],["LIFX Smart Bulb","https://geni.us/ToDF","a","B08BKZFHQQ"],["COB RGB LED Strip (high CRI)","https://geni.us/5YCBuq","a","B08Q3RKCZH"]]},
+ {id:"decor",t:"Wall and decor",it:[
+  ["Walnut Slat Acoustic Panels","https://geni.us/WalnutSlatPanels","w","slat"],["IKEA SKÅDIS Pegboard","https://geni.us/IkeaPegboardBlack","i","skadis"],["Xreart Game Boy Color Frame","https://geni.us/XreartGameboyColor","x","xreart"],["LEGO Mandalorian Helmet","https://geni.us/l9eAcZ9","a","B09JKZM4CM"],["Mid-Century Modern Clock","https://geni.us/x4VIFME","a","B09WRQPL6Y"]]},
+ {id:"diy",t:"DIY and install",it:[
+  ["FrogTape Painter's Tape","https://geni.us/5pN19P6","a","B07PJVMHBJ"],["3M Command Strips (20 lb)","https://geni.us/FYD3","a","B09XJC7JKZ"],["Photography Diffusion Material","https://geni.us/N0AauV","a","B08F8QX174"],["Aluminum Foil Tape","https://geni.us/qQWcI","a","B09BHWMSTD"],["Neodymium Magnets","https://geni.us/Gy80","a","B07DGTT52D"],["Tung Oil Wood Finish","https://geni.us/P26yOaI","a","B002V4PF3K"],["Paintable Cable Covers","https://geni.us/aYMGYu","a","B0982247D1"]]}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
+const $=id=>document.getElementById(id);
+// if a live photo fails, fall back to the saved copy
+document.addEventListener("error",e=>{const i=e.target;if(i.tagName==="IMG"&&i.dataset.fb&&i.src.indexOf(i.dataset.fb)<0)i.src=i.dataset.fb},true);
+$("cats").innerHTML=D.map(s=>`<a href="#${s.id}">${esc(s.t)}</a>`).join("")+`<a href="#faq">FAQ</a>`;
+const card=([n,u,k,img,full])=>{const local="img/"+(img.includes(".")?img:img+".jpg");
+ const src=AZ[img]?`https://m.media-amazon.com/images/I/${AZ[img]}._AC_SL500_.jpg`:local;
+ return `<a class="item" href="${esc(u)}" target="_blank" rel="noopener sponsored" data-s="${esc((n+" "+ST[k]).toLowerCase())}"><div class="ph${full?" full":""}"><img src="${esc(src)}" data-fb="${esc(local)}" alt="${esc(n)}" loading="lazy"></div><div class="tx"><h3>${esc(n)}</h3><p>${esc(ST[k])}</p><span class="go">View →</span></div></a>`};
+const list=$("list"),q=$("q");
+list.innerHTML=D.map(s=>`<section class="cat" id="${s.id}"><div class="sh"><h2>${esc(s.t)}</h2><p>${s.n?s.n+" · ":""}${s.it.length} items</p></div><div class="grid">${s.it.map(card).join("")}</div></section>`).join("");
+q.addEventListener("input",()=>{const v=q.value.trim().toLowerCase();let any=0;
+ for(const sec of list.querySelectorAll("section")){let c=0;for(const a of sec.querySelectorAll(".item")){const m=!v||a.dataset.s.includes(v);a.style.display=m?"":"none";c+=m}sec.style.display=c?"":"none";any+=c}
+ $("none").style.display=any?"none":"block"});
+const cp=$("copy");
+cp.addEventListener("click",async()=>{try{await navigator.clipboard.writeText("LUKE");cp.textContent="Copied!"}catch(e){cp.textContent="LUKE"}setTimeout(()=>cp.textContent="Copy",1800)});
+addEventListener("claude:export",e=>e.detail.setRows("#list",D.flatMap(s=>s.it.map(([n,u,k])=>({Category:s.t,Product:n,Store:ST[k],Link:u})))));
+}
+</script>
+</body>
+</html>
